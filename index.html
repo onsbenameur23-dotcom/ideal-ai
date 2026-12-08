@@ -17,7 +17,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--card) 72%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 .brand{text-align:center}.brand b{font-size:20px;letter-spacing:.14em;background:linear-gradient(90deg,var(--pri),var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}.brand b i{font-style:normal}
 .brand small{display:block;color:var(--mute);font-size:11px;margin-top:-2px}
-.hb{display:flex;gap:6px}.hb.r{justify-content:flex-end}
+.hb{display:flex;gap:6px}.hb.rt{justify-content:flex-end}
 button{font:inherit;cursor:pointer;color:inherit}
 .ib{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:7px 10px;font-size:13px;display:inline-flex;align-items:center;gap:6px;transition:.15s;white-space:nowrap}.ib:hover{border-color:var(--pri)}
 .ib.on{background:linear-gradient(135deg,var(--pri),var(--acc));color:#fff;border-color:transparent}.ib svg{width:17px;height:17px}
@@ -77,7 +77,7 @@ th,td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--line);white-
 <header>
  <div class="hb"><button class="ib" onclick="tog()">🕘</button><button class="ib" onclick="openPg()">📋 Pages</button></div>
  <div class="brand"><b>IDEAL <i>AI</i></b><small>Ideal Confection · Agent intelligent</small></div>
- <div class="hb r"><button class="ib" id="tb" onclick="toggleTheme()" title="Mode clair / sombre"></button><button class="ib on" id="vb" onclick="togVoice()" title="Lecture vocale automatique"></button></div>
+ <div class="hb rt"><button class="ib" id="tb" onclick="toggleTheme()" title="Mode clair / sombre"></button><button class="ib on" id="vb" onclick="togVoice()" title="Lecture vocale automatique"></button></div>
 </header>
 <main id="main">
  <div class="hero" id="hero">
